@@ -21,5 +21,3 @@ for rural microgrids using PMU time-series data.
 pip install -r requirements.txt
 streamlit run app.py
 
-## Deployment
-Deployed using Streamlit Cloud.
