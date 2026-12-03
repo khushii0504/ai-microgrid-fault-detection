@@ -8,16 +8,16 @@ for rural microgrids using PMU time-series data.
 - Anomaly Detection (Isolation Forest)
 - Fault Classification (Random Forest)
 - Future Fault Forecasting (LSTM)
-- Interactive Streamlit Dashboard
+
 
 ## Tech Stack
 - Python
 - Scikit-learn
 - TensorFlow
-- Streamlit
+
 
 ## How to Run Locally
 
 pip install -r requirements.txt
-streamlit run app.py
+
 
